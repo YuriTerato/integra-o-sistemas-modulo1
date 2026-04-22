@@ -1,0 +1,62 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Produtos CRUD",
+  "dateExported": "2026-04-22",
+  "version": "1.1",
+  "folders": [
+    {
+      "name": "Produtos",
+      "containerId": "",
+      "created": "2026-04-22T00:00:00.000Z",
+      "sortNum": 1
+    }
+  ],
+  "requests": [
+    {
+      "name": "GET - Listar Produtos",
+      "url": "http://localhost:3000/produto",
+      "method": "GET",
+      "sortNum": 1,
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "headers": [],
+      "body": { "type": "none" }
+    },
+    {
+      "name": "POST - Criar Produto",
+      "url": "http://localhost:3000/produto",
+      "method": "POST",
+      "sortNum": 2,
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "headers": [{ "name": "Content-Type", "value": "application/json" }],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Teclado\",\n  \"preco\": 250\n}"
+      }
+    },
+    {
+      "name": "PUT - Atualizar Produto",
+      "url": "http://localhost:3000/produto/1",
+      "method": "PUT",
+      "sortNum": 3,
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "headers": [{ "name": "Content-Type", "value": "application/json" }],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"preco\": 4000\n}"
+      }
+    },
+    {
+      "name": "DELETE - Remover Produto",
+      "url": "http://localhost:3000/produto/1",
+      "method": "DELETE",
+      "sortNum": 4,
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "headers": [],
+      "body": { "type": "none" }
+    }
+  ]
+}
